@@ -154,6 +154,7 @@ let searchQuery = '';
 let searchAllText = false;
 
 export const locations = locationData.locations;
+export const northBastionlocations = locationData.northBastion;
 export const hiddenLocations = locationData.hiddenLocations;
 export const lastListenerLocations = locationData.lastListenerLocations;
 export const caves = locationData.caves;
@@ -446,6 +447,8 @@ export function refreshDisplay() {
     
     // Add markers for enabled location types
     addMarkersToMap(locations, 'regular');
+
+    addMarkersToMap(northBastionlocations, 'northBastion');
     
     if (showHidden) {
         addMarkersToMap(hiddenLocations, 'hidden');
@@ -633,6 +636,7 @@ function displayLocationSections() {
     
     // Filter locations based on search query
     const filteredLocations = filterLocations(locations);
+    const filteredNorthBastionLocations = filterLocations(northBastionlocations);
     const filteredHiddenLocations = filterLocations(hiddenLocations);
     const filteredLastListenerLocations = filterLocations(lastListenerLocations);
     const filteredCaves = filterLocations(caves);
@@ -640,6 +644,7 @@ function displayLocationSections() {
     // Show message if no results
     if (searchQuery && 
         filteredLocations.length === 0 && 
+        filteredNorthBastionLocations.length === 0 && 
         filteredHiddenLocations.length === 0 && 
         filteredLastListenerLocations.length === 0 && 
         filteredCaves.length === 0) {
@@ -651,6 +656,11 @@ function displayLocationSections() {
     if (filteredLocations.length > 0) {
         const mainSection = createLocationSection('Locations', filteredLocations, 'main-locations', true);
         locationList.appendChild(mainSection);
+    }
+    
+    if (filteredNorthBastionLocations.length > 0) {
+        const northBastionSection = createLocationSection('North Bastion', filteredNorthBastionLocations, 'north-bastion-locations', false);
+        locationList.appendChild(northBastionSection);
     }
     
     if (showHidden && filteredHiddenLocations.length > 0) {

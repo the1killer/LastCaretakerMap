@@ -605,25 +605,6 @@
               "gameid":  "EdenPishon"
             },
             {
-              "name":  "North Bastion Transfer Gate",
-              "id":  "57",
-              "description":  "Teleportation gate for the North Bastion.",
-              "longitude":  54,
-              "latitude":  -1012,
-              "type":  "Portal",
-              "gameid":  "ArchSnowBiome"
-            },
-            {
-              "name":  "North Bastion",
-              "id":  "58",
-              "description":  "The North Bastion is a far off research base located in the northern part of the world. You cannot reach it by sea as the ice and freezing starts 37.5km out.",
-              "longitude":  55,
-              "latitude":  -1020,
-              "type":  "RockySpire",
-              "secondaryNumbers": "120-04",
-              "gameid":  "NorthBastion"
-            },
-            {
               "name":  "Lazarus Complex Transfer Gate",
               "id":  "59",
               "visibleByDefault":  false,
@@ -632,6 +613,90 @@
               "latitude":  -2,
               "type":  "Portal",
               "gameid":  "Lazarus"
+            }
+          ],
+  "northBastion":  [
+            {
+              "name":  "North Bastion Transfer Gate",
+              "id":  "nb1",
+              "description":  "Teleportation gate for the North Bastion.",
+              "longitude":  53,
+              "latitude":  -1011,
+              "type":  "Portal",
+              "gameid":  "ArchSnowBiome"
+            },
+            {
+              "name":  "North Bastion",
+              "id":  "nb2",
+              "description":  "The North Bastion is a far off research base located in the northern part of the world. You cannot reach it by sea as the ice and freezing starts 37.5km out.",
+              "longitude":  55,
+              "latitude":  -1020,
+              "type":  "RockySpire",
+              "secondaryNumbers":  "120-04",
+              "gameid":  "NorthBastion"
+            },
+            {
+              "name": "Wayfire Beacon",
+              "id": "nb3",
+              "description": "",
+              "longitude": 56,
+              "latitude": -1018,
+              "type": "Hanger",
+              "gameid": "WayfireBeaconA"
+            },
+            {
+              "name": "Kestrel Settlement",
+              "id": "nb4",
+              "description": "",
+              "longitude": 39,
+              "latitude": -1011,
+              "type": "Hanger",
+              "gameid": "KestrelA"
+            },
+            {
+              "name": "Ironmouth Settlement",
+              "id": "nb5",
+              "description": "",
+              "longitude": 34,
+              "latitude": -1036,
+              "type": "Hanger",
+              "gameid": "IronmouthA"
+            },
+            {
+              "name": "Hearth Settlement",
+              "id": "nb6",
+              "description": "",
+              "longitude": 89,
+              "latitude": -1035,
+              "type": "Hanger",
+              "gameid": "HearthA"
+            },
+            {
+              "name": "Blackdog Settlement",
+              "id": "nb7",
+              "description": "",
+              "longitude": 80,
+              "latitude": -1000,
+              "type": "Hanger",
+              "gameid": "BlackdogA"
+            },
+            {
+              "name": "Last Light Settlement",
+              "id": "nb8",
+              "description": "",
+              "longitude": 46,
+              "latitude": -973,
+              "type": "Hanger",
+              "gameid": "LastLightA"
+            },
+            {
+              "name": "Surface Runner Garage",
+              "id": "nb9",
+              "description": "",
+              "longitude": 64,
+              "latitude": -1017,
+              "type": "Hanger",
+              "gameid": "SurfaceRunnerGarageA"
             }
           ],
   "hiddenLocations":  [
