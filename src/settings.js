@@ -34,7 +34,8 @@ const defaultMarkerColors = {
     Silo: '#ff9900',
     "StatueSpire": '#CCCCCC',
     "Eden": '#ffffff',
-    "Lab": '#4eaad4'
+    "Lab": '#4eaad4',
+    "Whale": '#999999'
 };
 
 // Friendly display names for types
@@ -57,7 +58,11 @@ const typeDisplayNames = {
     StarChild: 'Star Child',
     RollerFactory: 'Roller Factory',
     GyroPlatform: 'Gyro Platform',
-    Silo: 'Silo'
+    Silo: 'Silo',
+    StatueSpire: 'Statue Spire',
+    Eden: 'Eden',
+    Lab: 'Lab',
+    Whale: 'Whale'
 };
 
 // Get the marker color for a given type, checking user overrides first

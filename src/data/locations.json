@@ -697,6 +697,69 @@
               "latitude": -1017,
               "type": "Hanger",
               "gameid": "SurfaceRunnerGarageA"
+            },
+            {
+              "name": "NB Whale Garage",
+              "id": "nb10",
+              "description": "NB Whale Garage is an oil harvesting location.",
+              "longitude": 65,
+              "latitude": -1018,
+              "type": "Whale",
+              "gameid": "NBWhaleGarage"
+            },
+            {
+              "name": "NB Whale NW",
+              "id": "nb11",
+              "description": "NB Whale NW is an oil harvesting location.",
+              "longitude": 38,
+              "latitude": -1039,
+              "type": "Whale",
+              "gameid": "NBWhaleNW"
+            },
+            {
+              "name": "NB Whale SSW",
+              "id": "nb12",
+              "description": "NB Whale SSW is an oil harvesting location.",
+              "longitude": 40,
+              "latitude": -974,
+              "type": "Whale",
+              "gameid": "NBWhaleSSW"
+            },
+            {
+              "name": "NB Whale W",
+              "id": "nb13",
+              "description": "NB Whale W is an oil harvesting location.",
+              "longitude": 42,
+              "latitude": -1014,
+              "type": "Whale",
+              "gameid": "NBWhaleW"
+            },
+            {
+              "name": "NB Whale SE",
+              "id": "nb14",
+              "description": "NB Whale X is an oil harvesting location.",
+              "longitude": 77,
+              "latitude": -1006,
+              "type": "Whale",
+              "gameid": "NBWhaleSE"
+            },
+            {
+              "name": "NB Whale NE",
+              "id": "nb15",
+              "description": "NB Whale NE is an oil harvesting location.",
+              "longitude": 91,
+              "latitude": -1030,
+              "type": "Whale",
+              "gameid": "NBWhaleNE"
+            },
+            {
+              "name": "NB Whale South",
+              "id": "nb16",
+              "description": "NB Whale South is an oil harvesting location.",
+              "longitude": 52,
+              "latitude": -992,
+              "type": "Whale",
+              "gameid": "NBWhaleS"
             }
           ],
   "hiddenLocations":  [
